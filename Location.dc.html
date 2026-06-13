@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smash — Find us</title>
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Rubik:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  a { color: inherit; text-decoration: none; }
+
+  /* hours rows */
+  .hrow { display:flex; justify-content:space-between; gap:14px; }
+  .hname { color:#9a8e78; font-weight:400; }
+  .hlabel { text-align:right; }
+  .hrow.today { background:#1a1206; color:#fbfaf7; margin:0 -8px; padding:4px 8px; }
+  .hrow.today .hname { color:#fbfaf7; font-weight:600; }
+  .hrow.today .hlabel { font-weight:600; }
+</style>
+</head>
+<body>
+<div style="font-family:'Spline Sans Mono',monospace;background:#e11d1d;color:#1a1206;min-height:100vh;padding:34px 40px 80px;display:flex;flex-direction:column;align-items:center;background-image:radial-gradient(circle at 50% 0%,rgba(255,255,255,.10),transparent 60%);">
+
+  <header style="width:100%;display:flex;align-items:center;gap:32px;margin-bottom:44px;font-family:'Rubik',system-ui,sans-serif;color:#ffffff;">
+    <a href="Smash.dc.html" style="font-family:'Anton',sans-serif;font-size:30px;letter-spacing:0.02em;line-height:1;color:#ffffff;">SMASH</a>
+    <nav style="display:flex;gap:30px;margin-left:24px;">
+      <a href="Smash.dc.html" style="color:#ffffff;font-size:14px;font-weight:600;letter-spacing:0.02em;opacity:0.92;">Home</a>
+      <a href="Menu.dc.html" style="color:#ffffff;font-size:14px;font-weight:600;letter-spacing:0.02em;opacity:0.92;">Menu</a>
+      <a href="Location.dc.html" style="color:#ffffff;font-size:14px;font-weight:600;letter-spacing:0.02em;opacity:1;">Find us</a>
+    </nav>
+    <div style="margin-left:auto;font-size:13px;font-weight:800;letter-spacing:0.32em;text-transform:uppercase;">Smash Burgers</div>
+  </header>
+
+  <div style="position:relative;width:466px;max-width:100%;background:#fbfaf7;padding:48px 38px 38px;box-shadow:0 38px 70px -24px rgba(0,0,0,.55);background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.012) 0 1px,transparent 1px 4px);">
+
+    <!-- top tear -->
+    <div style="position:absolute;left:0;right:0;top:-9px;height:18px;background:radial-gradient(circle at 9px 20px,transparent 9px,#fbfaf7 9px);background-size:18px 18px;"></div>
+
+    <!-- header -->
+    <div style="text-align:center;border-bottom:2px dashed rgba(0,0,0,.22);padding-bottom:22px;">
+      <a href="Smash.dc.html" style="font-family:'Anton',sans-serif;font-size:56px;text-transform:uppercase;line-height:.95;letter-spacing:.02em;display:inline-block;">SMASH</a>
+      <div style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#9a8e78;margin-top:10px;">Smash Burgers &middot; Riyadh</div>
+      <div style="font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#bdb39f;margin-top:7px;">Guest copy &mdash; find us</div>
+    </div>
+
+    <!-- status -->
+    <div style="text-align:center;padding:22px 0;border-bottom:2px dashed rgba(0,0,0,.22);">
+      <div id="status-open" style="font-family:'Anton',sans-serif;font-size:34px;text-transform:uppercase;color:#1b7a3d;line-height:1;display:block;">&#9733; OPEN NOW &#9733;</div>
+      <div id="status-closed" style="font-family:'Anton',sans-serif;font-size:34px;text-transform:uppercase;color:#b81212;line-height:1;display:none;">&mdash; CLOSED &mdash;</div>
+      <div id="status-detail" style="font-size:12px;color:#9a8e78;margin-top:8px;">&nbsp;</div>
+    </div>
+
+    <!-- location -->
+    <div style="display:flex;flex-direction:column;gap:13px;font-size:13px;padding:22px 0;border-bottom:2px dashed rgba(0,0,0,.22);">
+      <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:#9a8e78;">LOCATION</span><span style="text-align:right;font-weight:600;">AL OLAYA</span></div>
+      <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:#9a8e78;">STREET</span><span style="text-align:right;">King Fahd Rd</span></div>
+      <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:#9a8e78;">CITY</span><span style="text-align:right;">Riyadh 12333</span></div>
+      <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:#9a8e78;">PHONE</span><span style="text-align:right;">+966 11 555 0142</span></div>
+      <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:#9a8e78;">EMAIL</span><span style="text-align:right;">hello&#64;smashburgers.sa</span></div>
+      <div style="display:flex;justify-content:space-between;gap:14px;"><span style="color:#9a8e78;">PARKING</span><span style="text-align:right;">Free lot, rear</span></div>
+    </div>
+
+    <!-- hours -->
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:13px;padding:22px 0;border-bottom:2px dashed rgba(0,0,0,.22);">
+      <div style="display:flex;justify-content:space-between;gap:14px;font-size:10px;letter-spacing:.18em;color:#bdb39f;margin-bottom:2px;"><span>HOURS</span><span>OPEN &mdash; CLOSE</span></div>
+      <div class="hrow" data-day="0"><span class="hname">SUN</span><span class="hlabel">12pm &ndash; 10pm</span></div>
+      <div class="hrow" data-day="1"><span class="hname">MON</span><span class="hlabel">11am &ndash; 11pm</span></div>
+      <div class="hrow" data-day="2"><span class="hname">TUE</span><span class="hlabel">11am &ndash; 11pm</span></div>
+      <div class="hrow" data-day="3"><span class="hname">WED</span><span class="hlabel">11am &ndash; 11pm</span></div>
+      <div class="hrow" data-day="4"><span class="hname">THU</span><span class="hlabel">11am &ndash; 11pm</span></div>
+      <div class="hrow" data-day="5"><span class="hname">FRI</span><span class="hlabel">11am &ndash; 1am</span></div>
+      <div class="hrow" data-day="6"><span class="hname">SAT</span><span class="hlabel">11am &ndash; 1am</span></div>
+    </div>
+
+    <!-- total -->
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:20px 0 22px;border-bottom:2px dashed rgba(0,0,0,.22);">
+      <span style="font-family:'Anton',sans-serif;font-size:22px;text-transform:uppercase;">Total due</span>
+      <span style="text-align:right;"><span style="font-family:'Anton',sans-serif;font-size:22px;">SR 0.00</span><br><span style="font-size:10px;letter-spacing:.16em;color:#9a8e78;">JUST SHOW UP &amp; EAT</span></span>
+    </div>
+
+    <!-- directions -->
+    <a href="https://maps.google.com/?q=King+Fahd+Road+Al+Olaya+Riyadh" target="_blank" rel="noopener" style="display:block;text-align:center;background:#1a1206;color:#fbfaf7;font-family:'Anton',sans-serif;font-size:19px;letter-spacing:.04em;text-transform:uppercase;padding:16px;margin-top:22px;">Get directions &rarr;</a>
+
+    <div style="text-align:center;font-size:10px;letter-spacing:.2em;color:#9a8e78;margin:20px 0 11px;">&mdash; OR ORDER ONLINE &mdash;</div>
+    <div style="display:flex;gap:8px;">
+      <a href="https://hungerstation.com" target="_blank" rel="noopener" style="flex:1;text-align:center;border:1.5px solid #1a1206;color:#1a1206;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:13px 6px;">HungerStation</a>
+      <a href="https://www.jahez.net" target="_blank" rel="noopener" style="flex:1;text-align:center;border:1.5px solid #1a1206;color:#1a1206;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:13px 6px;">Jahez</a>
+    </div>
+
+    <div style="text-align:center;font-size:10px;letter-spacing:.2em;color:#9a8e78;margin-top:22px;">*** STACKED HIGH &middot; PRICED LOW ***<br>THANK YOU &mdash; SEE YOU SOON</div>
+
+    <!-- barcode -->
+    <div style="display:flex;justify-content:center;gap:3px;align-items:flex-end;height:44px;margin-top:18px;">
+      <div style="width:2px;height:100%;background:#1a1206;"></div><div style="width:4px;height:100%;background:#1a1206;"></div><div style="width:2px;height:100%;background:#1a1206;"></div><div style="width:5px;height:100%;background:#1a1206;"></div><div style="width:2px;height:100%;background:#1a1206;"></div><div style="width:3px;height:100%;background:#1a1206;"></div><div style="width:6px;height:100%;background:#1a1206;"></div><div style="width:2px;height:100%;background:#1a1206;"></div><div style="width:4px;height:100%;background:#1a1206;"></div><div style="width:2px;height:100%;background:#1a1206;"></div><div style="width:5px;height:100%;background:#1a1206;"></div><div style="width:3px;height:100%;background:#1a1206;"></div><div style="width:6px;height:100%;background:#1a1206;"></div><div style="width:2px;height:100%;background:#1a1206;"></div><div style="width:3px;height:100%;background:#1a1206;"></div><div style="width:5px;height:100%;background:#1a1206;"></div>
+    </div>
+    <div style="text-align:center;font-size:10px;letter-spacing:.32em;color:#1a1206;margin-top:8px;">SMASH &middot; AL OLAYA &middot; RUH</div>
+
+    <!-- bottom tear -->
+    <div style="position:absolute;left:0;right:0;bottom:-9px;height:18px;background:radial-gradient(circle at 9px -2px,transparent 9px,#fbfaf7 9px);background-size:18px 18px;"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  // open/close hours per weekday (0 = Sunday). c > 24 means past midnight.
+  var sched = {
+    0: { o: 12, c: 22 },
+    1: { o: 11, c: 23 },
+    2: { o: 11, c: 23 },
+    3: { o: 11, c: 23 },
+    4: { o: 11, c: 23 },
+    5: { o: 11, c: 25 },
+    6: { o: 11, c: 25 }
+  };
+  var names = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+  var now = new Date();
+  var d = now.getDay();
+  var h = now.getHours() + now.getMinutes() / 60;
+  var today = sched[d];
+  var closeCapped = today.c > 24 ? 24 : today.c;
+  var openNow = h >= today.o && h < closeCapped;
+
+  function fmt(hr) {
+    hr = ((hr % 24) + 24) % 24;
+    var ap = hr >= 12 ? 'pm' : 'am';
+    var x = hr % 12;
+    if (x === 0) x = 12;
+    return x + ap;
+  }
+
+  document.getElementById('status-open').style.display = openNow ? 'block' : 'none';
+  document.getElementById('status-closed').style.display = openNow ? 'none' : 'block';
+  document.getElementById('status-detail').textContent =
+    (openNow ? 'Open until ' + fmt(today.c) : 'Opens ' + fmt(today.o)) + ' · ' + names[d];
+
+  var row = document.querySelector('.hrow[data-day="' + d + '"]');
+  if (row) row.classList.add('today');
+})();
+</script>
+</body>
+</html>

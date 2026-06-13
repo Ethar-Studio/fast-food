@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smash — Smash Burgers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Rubik:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; }
+  a { text-decoration: none; }
+  @keyframes smash-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  /* Saudi Riyal symbol — takes the current text colour */
+  .riyal{display:inline-block;width:0.78em;height:0.86em;background-color:currentColor;
+    -webkit-mask:url(riyal.svg) center/contain no-repeat;mask:url(riyal.svg) center/contain no-repeat;
+    vertical-align:-0.06em;margin-right:0.1em;}
+</style>
+</head>
+<body>
+<div style="font-family:'Rubik', system-ui, sans-serif;color:#1a1206;background:#f0efec;">
+
+  <!-- HERO -->
+  <section style="position:relative;height:100vh;background:#e11d1d;color:#ffffff;display:flex;flex-direction:column;padding:34px 40px 0;overflow:hidden;">
+    <!-- top bar -->
+    <header style="display:flex;align-items:center;gap:32px;">
+      <a href="Smash.dc.html" style="font-family:'Anton',sans-serif;font-size:30px;letter-spacing:0.02em;line-height:1;color:#ffffff;text-decoration:none;">SMASH</a>
+      <nav style="display:flex;gap:30px;margin-left:24px;">
+        <a href="Smash.dc.html" style="color:#ffffff;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:0.02em;opacity:1;">Home</a>
+        <a href="Menu.dc.html" style="color:#ffffff;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:0.02em;opacity:0.92;">Menu</a>
+        <a href="Location.dc.html" style="color:#ffffff;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:0.02em;opacity:0.92;">Find us</a>
+      </nav>
+      <div style="margin-left:auto;font-size:13px;font-weight:800;letter-spacing:0.32em;text-transform:uppercase;">Smash Burgers</div>
+    </header>
+
+    <!-- headline block -->
+    <div style="flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:16px 0;max-width:1100px;">
+      <div style="font-size:13px;font-weight:800;letter-spacing:0.3em;text-transform:uppercase;opacity:0.85;margin-bottom:clamp(12px,2.5vh,26px);">Smashed to order, every time</div>
+      <h1 style="font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(44px,min(11vw,15vh),168px);line-height:0.9;letter-spacing:0.005em;margin:0;">Stacked high,<br>priced low</h1>
+      <p style="font-size:clamp(16px,2.2vh,20px);line-height:1.5;max-width:540px;margin:clamp(16px,3vh,34px) 0 0;opacity:0.94;text-wrap:pretty;">Two smashed patties, melted American, toasted potato bun. That is the whole story.</p>
+      <div style="display:flex;gap:16px;margin-top:clamp(20px,4vh,40px);flex-wrap:wrap;">
+        <a href="Menu.dc.html" style="background:#ffffff;color:#e11d1d;text-decoration:none;font-weight:800;font-size:16px;letter-spacing:0.02em;padding:18px 34px;border-radius:999px;">Order now</a>
+        <a href="Menu.dc.html" style="border:2px solid rgba(255,255,255,0.55);color:#ffffff;text-decoration:none;font-weight:600;font-size:16px;padding:16px 32px;border-radius:999px;">See the menu</a>
+      </div>
+    </div>
+
+    <!-- marquee strip -->
+    <div style="margin:0 -40px;border-top:1px solid rgba(255,255,255,0.28);overflow:hidden;white-space:nowrap;padding:16px 0;">
+      <div style="display:inline-flex;animation:smash-marquee 28s linear infinite;font-family:'Anton',sans-serif;font-size:24px;letter-spacing:0.04em;text-transform:uppercase;">
+        <span style="opacity:0.92;padding-right:0;">Open till late&nbsp;&nbsp;&bull;&nbsp;&nbsp;No frills&nbsp;&nbsp;&bull;&nbsp;&nbsp;Cash or card&nbsp;&nbsp;&bull;&nbsp;&nbsp;Stacked high&nbsp;&nbsp;&bull;&nbsp;&nbsp;Priced low&nbsp;&nbsp;&bull;&nbsp;&nbsp;Open till late&nbsp;&nbsp;&bull;&nbsp;&nbsp;No frills&nbsp;&nbsp;&bull;&nbsp;&nbsp;Cash or card&nbsp;&nbsp;&bull;&nbsp;&nbsp;Stacked high&nbsp;&nbsp;&bull;&nbsp;&nbsp;Priced low&nbsp;&nbsp;&bull;&nbsp;&nbsp;Open till late&nbsp;&nbsp;&bull;&nbsp;&nbsp;No frills&nbsp;&nbsp;&bull;&nbsp;&nbsp;Cash or card&nbsp;&nbsp;&bull;&nbsp;&nbsp;Stacked high&nbsp;&nbsp;&bull;&nbsp;&nbsp;Priced low&nbsp;&nbsp;&bull;&nbsp;&nbsp;</span>
+        <span style="opacity:0.92;">Open till late&nbsp;&nbsp;&bull;&nbsp;&nbsp;No frills&nbsp;&nbsp;&bull;&nbsp;&nbsp;Cash or card&nbsp;&nbsp;&bull;&nbsp;&nbsp;Stacked high&nbsp;&nbsp;&bull;&nbsp;&nbsp;Priced low&nbsp;&nbsp;&bull;&nbsp;&nbsp;Open till late&nbsp;&nbsp;&bull;&nbsp;&nbsp;No frills&nbsp;&nbsp;&bull;&nbsp;&nbsp;Cash or card&nbsp;&nbsp;&bull;&nbsp;&nbsp;Stacked high&nbsp;&nbsp;&bull;&nbsp;&nbsp;Priced low&nbsp;&nbsp;&bull;&nbsp;&nbsp;Open till late&nbsp;&nbsp;&bull;&nbsp;&nbsp;No frills&nbsp;&nbsp;&bull;&nbsp;&nbsp;Cash or card&nbsp;&nbsp;&bull;&nbsp;&nbsp;Stacked high&nbsp;&nbsp;&bull;&nbsp;&nbsp;Priced low&nbsp;&nbsp;&bull;&nbsp;&nbsp;</span>
+      </div>
+    </div>
+  </section>
+
+
+</div>
+</body>
+</html>

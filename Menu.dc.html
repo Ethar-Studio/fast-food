@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smash — Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Rubik:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Rubik',system-ui,sans-serif;color:#1a1206;background:#fff;}
+  a{text-decoration:none;}
+
+  .wrap{max-width:1100px;margin:0 auto;}
+
+  /* header */
+  .nav{display:flex;align-items:center;gap:30px;padding:22px 48px;border-bottom:1px solid rgba(0,0,0,0.08);}
+  .logo{font-family:'Anton',sans-serif;font-size:26px;letter-spacing:0.02em;color:#1a1206;}
+  .nav-links{display:flex;gap:26px;margin-left:18px;}
+  .nav-links a{color:#5c4a1f;font-size:14px;font-weight:600;}
+  .nav-links a.active{color:#1a1206;font-weight:700;border-bottom:2px solid #e11d1d;padding-bottom:3px;}
+  .btn{margin-left:auto;background:#e11d1d;color:#fff;font-weight:800;font-size:14px;padding:12px 24px;border-radius:999px;transition:background .15s;}
+  .btn:hover{background:#c01818;}
+
+  /* page head */
+  .head{padding:56px 48px 36px;border-bottom:1px solid rgba(0,0,0,0.08);display:flex;align-items:flex-end;justify-content:space-between;gap:30px;flex-wrap:wrap;}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:0.28em;text-transform:uppercase;color:#e11d1d;}
+  .title{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:78px;line-height:0.88;margin:14px 0 0;}
+  .head p{font-size:15px;line-height:1.6;color:#5c4a1f;max-width:300px;margin:0;text-wrap:pretty;}
+
+  /* sections */
+  .body{padding:44px 48px 64px;display:flex;flex-direction:column;gap:48px;}
+  .cat{display:flex;align-items:center;gap:16px;margin-bottom:8px;}
+  .cat h2{font-family:'Anton',sans-serif;font-size:18px;text-transform:uppercase;letter-spacing:0.12em;margin:0;}
+  .cat .rule{flex:1;height:2px;background:#e11d1d;}
+
+  .row{display:flex;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid rgba(0,0,0,0.07);}
+  .row .name{min-width:240px;flex:none;}
+  .row .name b{font-size:18px;font-weight:600;}
+  .row .name span{display:block;font-size:13px;color:#9a8e78;margin-top:3px;}
+  .row .lead{flex:1;border-bottom:1.5px dotted rgba(0,0,0,0.22);transform:translateY(-5px);}
+  .row .price{font-family:'Anton',sans-serif;font-size:24px;color:#e11d1d;flex:none;}
+
+  /* Saudi Riyal symbol — takes the current text colour */
+  .riyal{display:inline-block;width:0.78em;height:0.86em;background-color:currentColor;
+    -webkit-mask:url(riyal.svg) center/contain no-repeat;mask:url(riyal.svg) center/contain no-repeat;
+    vertical-align:-0.06em;margin-right:0.12em;}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:48px;}
+  .row.compact .name{min-width:0;flex:1;}
+  .row.compact .name b{font-size:16px;}
+  .row.compact .price{font-size:20px;}
+
+  @media(max-width:720px){
+    .nav,.head,.body{padding-left:24px;padding-right:24px;}
+    .title{font-size:54px;}
+    .two{grid-template-columns:1fr;gap:48px;}
+  }
+</style>
+</head>
+<body>
+
+  <header class="nav">
+    <a href="Smash.dc.html" class="logo">SMASH</a>
+    <nav class="nav-links">
+      <a href="Menu.dc.html" class="active">Menu</a>
+      <a href="#">Deals</a>
+      <a href="Location.dc.html">Find us</a>
+    </nav>
+    <a href="#" class="btn">Order now</a>
+  </header>
+
+  <section class="head">
+    <div>
+      <div class="eyebrow">Smashed to order</div>
+      <h1 class="title">The Menu</h1>
+    </div>
+    <p>Every burger comes with a side of fries. Add a shake for <span class="riyal"></span>15. Open 11am till late, daily.</p>
+  </section>
+
+  <div class="body">
+
+    <!-- Burgers -->
+    <section>
+      <div class="cat"><h2>Burgers</h2><div class="rule"></div></div>
+
+      <div class="row">
+        <div class="name"><b>The Original</b><span>Two smashed patties, American, pickles, house sauce.</span></div>
+        <div class="lead"></div><div class="price"><span class="riyal"></span>28</div>
+      </div>
+      <div class="row">
+        <div class="name"><b>Double Stack</b><span>Four patties, double cheese, for the seriously hungry.</span></div>
+        <div class="lead"></div><div class="price"><span class="riyal"></span>38</div>
+      </div>
+      <div class="row">
+        <div class="name"><b>Bacon Smash</b><span>Two patties, smoked bacon, crispy onions, BBQ.</span></div>
+        <div class="lead"></div><div class="price"><span class="riyal"></span>38</div>
+      </div>
+      <div class="row">
+        <div class="name"><b>Cheese Please</b><span>Two patties and triple American. No distractions.</span></div>
+        <div class="lead"></div><div class="price"><span class="riyal"></span>32</div>
+      </div>
+      <div class="row">
+        <div class="name"><b>The Veg</b><span>Smashed black-bean patty, all the same trimmings.</span></div>
+        <div class="lead"></div><div class="price"><span class="riyal"></span>28</div>
+      </div>
+    </section>
+
+    <!-- Sides + Shakes -->
+    <div class="two">
+      <section>
+        <div class="cat"><h2>Sides</h2><div class="rule"></div></div>
+        <div class="row compact"><div class="name"><b>Fries</b></div><div class="lead"></div><div class="price"><span class="riyal"></span>12</div></div>
+        <div class="row compact"><div class="name"><b>Cheese Fries</b></div><div class="lead"></div><div class="price"><span class="riyal"></span>16</div></div>
+        <div class="row compact"><div class="name"><b>Onion Rings</b></div><div class="lead"></div><div class="price"><span class="riyal"></span>16</div></div>
+        <div class="row compact"><div class="name"><b>Slaw</b></div><div class="lead"></div><div class="price"><span class="riyal"></span>12</div></div>
+      </section>
+      <section>
+        <div class="cat"><h2>Shakes</h2><div class="rule"></div></div>
+        <div class="row compact"><div class="name"><b>Vanilla</b></div><div class="lead"></div><div class="price"><span class="riyal"></span>15</div></div>
+        <div class="row compact"><div class="name"><b>Chocolate</b></div><div class="lead"></div><div class="price"><span class="riyal"></span>15</div></div>
+        <div class="row compact"><div class="name"><b>Salted Caramel</b></div><div class="lead"></div><div class="price"><span class="riyal"></span>18</div></div>
+        <div class="row compact"><div class="name"><b>Strawberry</b></div><div class="lead"></div><div class="price"><span class="riyal"></span>18</div></div>
+      </section>
+    </div>
+
+  </div>
+
+</body>
+</html>
